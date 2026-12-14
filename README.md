@@ -1,6 +1,8 @@
 # AI 實務經驗分享
 
-本公開儲存庫管理經核准的互動式 HTML 簡報。V0.1 僅提供系列預備頁。
+本公開儲存庫管理經核准的互動式 HTML 簡報。
+
+- [VOL.01｜利用 AI，獲得使用其他工具的能力](https://wenpinhsu-eng.github.io/ai-experience-sharing/vol01/)（V0.7，共 8 頁）
 
 ## 預覽與發布
 
